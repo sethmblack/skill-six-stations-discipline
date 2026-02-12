@@ -1,12 +1,10 @@
 ---
 name: six-stations-discipline
-description: A complete framework for spiritual self-discipline derived from Al-Ghazali's
-  *Ihya 'Ulum al-Din* Book 38 (Vigilance and Self-Examination). This system treats
-  spiritual development as a cycle of com...
+description: A complete framework for spiritual self-discipline derived from Al-Ghazali's *Ihya 'Ulum al-Din* Book 38 (Vigilance and Self-Examination). This system treats spiritual development as a cycle of com...
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - six-stations-discipline
 - transformation
